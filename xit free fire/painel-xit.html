@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Dark Aura 1.0</title>
+  <link rel="stylesheet" href="painel-xit.css" />
+</head>
+<body>
+  <div class="painel">
+
+    <!-- Barra de título -->
+    <div class="painel__titlebar">
+      <span class="painel__title">⚡ PAINEL DARK AURA 1.0</span>
+      <div class="painel__titlebar-actions">
+        <button class="painel__btn-min">—</button>
+        <button class="painel__btn-close">✕</button>
+      </div>
+    </div>
+
+    <div class="painel__body">
+
+      <!-- Sidebar / Menu lateral -->
+      <nav class="painel__sidebar">
+        <ul class="painel__menu">
+          <li class="painel__menu-item painel__menu-item--active">
+            <span class="painel__menu-icon">✦</span> Principal
+          </li>
+          <li class="painel__menu-item">
+            <span class="painel__menu-icon">⚙</span> Configs
+          </li>
+          <li class="painel__menu-item">
+            <span class="painel__menu-icon">❄</span> Gelos
+          </li>
+          <li class="painel__menu-item">
+            <span class="painel__menu-icon">⚡</span> IA
+          </li>
+          <li class="painel__menu-item">
+            <span class="painel__menu-icon">◈</span> Otimizar
+          </li>
+          <li class="painel__menu-item">
+            <span class="painel__menu-icon">☰</span> Sobre
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Conteúdo principal -->
+      <main class="painel__content">
+
+        <!-- Seção: Tipo de HS -->
+        <section class="painel__section">
+          <h3 class="painel__section-title">DEFINA O TIPO DE HS DESEJADO</h3>
+          <div class="painel__radio-group">
+            <label class="painel__radio-label">
+              <input type="radio" name="hs" value="cabeca" checked />
+              <span class="painel__radio-custom"></span>
+              CABEÇA
+            </label>
+            <label class="painel__radio-label">
+              <input type="radio" name="hs" value="pescoco" />
+              <span class="painel__radio-custom"></span>
+              PESCOÇO
+            </label>
+            <label class="painel__radio-label">
+              <input type="radio" name="hs" value="peito" />
+              <span class="painel__radio-custom"></span>
+              PEITO
+            </label>
+          </div>
+        </section>
+
+        <div class="painel__divider"></div>
+
+        <!-- Seção: Bypass Function -->
+        <section class="painel__section">
+          <h3 class="painel__section-title">BYPASS FUNCTION</h3>
+          <div class="painel__checkbox-group">
+            <label class="painel__checkbox-label">
+              <input type="checkbox" name="antiban" />
+              <span class="painel__checkbox-custom"></span>
+              ANTIBAN
+            </label>
+            <label class="painel__checkbox-label">
+              <input type="checkbox" name="antilag" />
+              <span class="painel__checkbox-custom"></span>
+              ANTI-LAG
+            </label>
+            <label class="painel__checkbox-label">
+              <input type="checkbox" name="fps" />
+              <span class="painel__checkbox-custom"></span>
+              FPS BOOST
+            </label>
+          </div>
+        </section>
+
+        <div class="painel__divider"></div>
+
+        <!-- Seção: Aimbot -->
+        <section class="painel__section">
+          <h3 class="painel__section-title">AIMBOT</h3>
+          <div class="painel__toggle-row">
+            <span>Aimbot Ativo</span>
+            <label class="painel__toggle">
+              <input type="checkbox" />
+              <span class="painel__toggle-slider"></span>
+            </label>
+          </div>
+          <div class="painel__toggle-row">
+            <span>Auto Headshot</span>
+            <label class="painel__toggle">
+              <input type="checkbox" checked />
+              <span class="painel__toggle-slider"></span>
+            </label>
+          </div>
+          <div class="painel__toggle-row">
+            <span>Wallhack</span>
+            <label class="painel__toggle">
+              <input type="checkbox" />
+              <span class="painel__toggle-slider"></span>
+            </label>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Rodapé / Status bar -->
+    <div class="painel__footer">
+      <span class="painel__status painel__status--online">● CONECTADO</span>
+      <span class="painel__version">v1.0 — Dark Aura</span>
+    </div>
+
+  </div>
+</body>
+</html>
